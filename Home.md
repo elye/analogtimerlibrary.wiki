@@ -24,7 +24,7 @@ A Timer, that has a single hand and tick as below
     `analogTimerView.stopTimer();`
 
 5. Reset the Timer by 
-    `analogTimerView.resetTimer();
+    `analogTimerView.resetTimer();`
 
 6. You could also set the additional attribute through xml. The below example of what could be set 
     ```xml
