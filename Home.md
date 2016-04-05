@@ -40,6 +40,17 @@ A Timer, that has a single hand and tick as below
    * The `period_second` is to indicate how many second does one tick takes. Default is 1 second. You could use fraction e.t. 0.5. Value shouldn't be lower than 0.1 though to avoid too much tick that force image refresh within a second.
    * The `max_time` is to indicate a the time will auto stop upon reaching this number of tick. This value should be equal or less than `one period second`
 
+7. Setting Time Out Listener. 
+This is useful whenever a timeout happens (i.e. when `max_time` has been achieved), the callback function will be triggered. 
+
+To do this, you could set the TimeOutListener e.g. 
+    analogTimerView.setTimeOutListener(new AnalogTimerView.TimeOutListener() {
+        @Override
+        public void onTimeOut() {
+            Toast.makeText(getBaseContext(), "Time Out!", Toast.LENGTH_SHORT).show();
+        }
+    });
+
 ## Requirement
 Android SDK API Version 16 and above.
 
