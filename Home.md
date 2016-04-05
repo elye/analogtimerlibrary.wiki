@@ -6,21 +6,20 @@ A Timer, that has a single hand and tick as below
 
 ## Features
 
-``
 ## Importing the Library
-On your project gradle, add
+On your project `build.gradle`, add
 
-    ```repositories {
+    repositories {
         maven {
             url 'https://dl.bintray.com/elye-project/maven'
         }
-    }```
+    }
 
-On your module grade, add
+On your module `build.gradle`, add
 
-    ```dependencies {
+    dependencies {
         compile 'com.elyeproj.libraries:analogtimerlibrary:1.0.0'
-    }```
+    }
 
 ## Licence
 
