@@ -25,6 +25,9 @@ A Timer, that has a single hand and tick as below
 
     `analogTimerView.stopTimer();`
 
+## Requirement
+Android SDK API Version 16 and above.
+
 ## Importing the Library
 On your project `build.gradle`, add
 
