@@ -44,12 +44,12 @@ A Timer, that has a single hand and tick as below
 This is useful whenever a timeout happens (i.e. when `max_time` has been achieved), the callback function will be triggered. 
 
 To do this, you could set the TimeOutListener e.g. 
-    analogTimerView.setTimeOutListener(new AnalogTimerView.TimeOutListener() {
+    `analogTimerView.setTimeOutListener(new AnalogTimerView.TimeOutListener() {
         @Override
         public void onTimeOut() {
             Toast.makeText(getBaseContext(), "Time Out!", Toast.LENGTH_SHORT).show();
         }
-    });
+    });`
 
 ## Requirement
 Android SDK API Version 16 and above.
