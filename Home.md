@@ -63,14 +63,6 @@ To do this, you could set the TimeOutListener e.g
 Android SDK API Version 16 and above.
 
 ## Importing the Library
-On your project `build.gradle`, add
-
-    repositories {
-        maven {
-            url 'https://dl.bintray.com/elye-project/maven'
-        }
-    }
-
 On your module `build.gradle`, add
 
     dependencies {
