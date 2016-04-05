@@ -8,10 +8,10 @@ A Timer, that has a single hand and tick as below
 
 1. Include `AnalogTimerView` in your layout file.
 
-    `<com.elyeproj.analogtimerlibrary.AnalogTimerView
+    `<<com.elyeproj.analogtimerlibrary.AnalogTimerView
          android:id="@+id/myTimer"
          android:layout_width="match_parent"
-         android:layout_height="match_parent"/\`
+         android:layout_height="match_parent"/>>`
 
 2. Instantiate the `AnalogTimerView` in your Activity/Fragment.
 
